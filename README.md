@@ -108,6 +108,28 @@ python main.py "What's my portfolio worth?"
 python main.py --demo
 ```
 
+### 🌐 Run the Web UI (Optional)
+
+The project includes a modern Next.js frontend with chat interface, portfolio dashboard, and audit trail visualization.
+
+```bash
+# Terminal 1: Start the API server
+python api.py
+
+# Terminal 2: Start the frontend
+cd frontend
+npm install
+npm run dev
+```
+
+Visit **http://localhost:3000** to access the web UI.
+
+**Frontend Features:**
+- 💬 **Chat Interface** - Interact with the agent through a clean chat UI
+- 📊 **Portfolio Dashboard** - Visualize holdings, allocation, and metrics
+- 🔒 **TEE Verification Badges** - Click to see cryptographic proof details
+- 📜 **Audit Trail** - Filter and explore all verified operations
+
 ---
 
 ## 💡 Example Usage
@@ -215,9 +237,19 @@ og-verified-agent/
 ├── tools.py          # Local analysis tools
 ├── onchain_tools.py  # On-chain ONNX model tools
 ├── config.py         # Configuration management
+├── api.py            # FastAPI backend for web UI
 ├── requirements.txt  # Python dependencies
 ├── .env.example      # Environment template
-└── README.md         # This file
+├── README.md         # This file
+└── frontend/         # Next.js web interface
+    ├── src/
+    │   ├── app/      # Next.js app router
+    │   └── components/
+    │       ├── ChatInterface.tsx
+    │       ├── PortfolioDashboard.tsx
+    │       ├── VerificationBadge.tsx
+    │       └── AuditTrail.tsx
+    └── package.json
 ```
 
 ---
